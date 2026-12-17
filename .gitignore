@@ -1,0 +1,15 @@
+.deps/
+__pycache__/
+*.py[cod]
+
+*.mp3
+*.wav
+*.mp4
+*.mkv
+!/SnakeEater/Snake_Eater_8bit_MV.mp4
+!/SnakeEater/Snake_Eater_8bit_Melody.mp3
+
+/BlueSquad/
+/BlueSquad[0-9]*/
+/Wardogs/work/
+/SnakeEater/Snake_Eater_8bit_Source/build/
